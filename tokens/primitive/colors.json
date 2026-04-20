@@ -1,0 +1,54 @@
+{
+  "color": {
+    "brand": {
+      "50":  { "value": "#EEF2FF", "type": "color", "description": "Brand lightest — backgrounds, highlights" },
+      "100": { "value": "#E0E7FF", "type": "color" },
+      "200": { "value": "#C7D2FE", "type": "color" },
+      "300": { "value": "#A5B4FC", "type": "color" },
+      "400": { "value": "#818CF8", "type": "color" },
+      "500": { "value": "#3366FF", "type": "color", "description": "Brand primary — AV Blue" },
+      "600": { "value": "#2255EE", "type": "color" },
+      "700": { "value": "#1A44CC", "type": "color" },
+      "800": { "value": "#1233A0", "type": "color" },
+      "900": { "value": "#0D2575", "type": "color", "description": "Brand darkest" }
+    },
+    "neutral": {
+      "0":   { "value": "#FFFFFF", "type": "color" },
+      "50":  { "value": "#F9FAFB", "type": "color" },
+      "100": { "value": "#F3F4F6", "type": "color" },
+      "200": { "value": "#E5E7EB", "type": "color" },
+      "300": { "value": "#D1D5DB", "type": "color" },
+      "400": { "value": "#9CA3AF", "type": "color" },
+      "500": { "value": "#6B7280", "type": "color" },
+      "600": { "value": "#4B5563", "type": "color" },
+      "700": { "value": "#374151", "type": "color" },
+      "800": { "value": "#1F2937", "type": "color" },
+      "900": { "value": "#111827", "type": "color" },
+      "950": { "value": "#030712", "type": "color", "description": "Near-black" }
+    },
+    "success": {
+      "50":  { "value": "#ECFDF5", "type": "color" },
+      "100": { "value": "#D1FAE5", "type": "color" },
+      "500": { "value": "#10B981", "type": "color", "description": "Success default" },
+      "700": { "value": "#047857", "type": "color" }
+    },
+    "warning": {
+      "50":  { "value": "#FFFBEB", "type": "color" },
+      "100": { "value": "#FEF3C7", "type": "color" },
+      "500": { "value": "#F59E0B", "type": "color", "description": "Warning default" },
+      "700": { "value": "#B45309", "type": "color" }
+    },
+    "error": {
+      "50":  { "value": "#FEF2F2", "type": "color" },
+      "100": { "value": "#FEE2E2", "type": "color" },
+      "500": { "value": "#EF4444", "type": "color", "description": "Error default" },
+      "700": { "value": "#B91C1C", "type": "color" }
+    },
+    "info": {
+      "50":  { "value": "#EFF6FF", "type": "color" },
+      "100": { "value": "#DBEAFE", "type": "color" },
+      "500": { "value": "#3B82F6", "type": "color", "description": "Info default" },
+      "700": { "value": "#1D4ED8", "type": "color" }
+    }
+  }
+}

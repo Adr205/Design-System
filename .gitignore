@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+presentation/node_modules/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V7
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Claude internal
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Generated thumbnails (regenerable)
+presentation/*.png
+presentation/*.pdf

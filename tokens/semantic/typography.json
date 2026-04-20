@@ -1,0 +1,169 @@
+{
+  "textStyle": {
+    "display-xl": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.8xl}",
+        "fontWeight":    "{fontWeight.extrabold}",
+        "lineHeight":    "{lineHeight.none}",
+        "letterSpacing": "{letterSpacing.tighter}"
+      },
+      "type": "typography",
+      "description": "Hero headlines — 96px / 800"
+    },
+    "display-lg": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.7xl}",
+        "fontWeight":    "{fontWeight.bold}",
+        "lineHeight":    "{lineHeight.none}",
+        "letterSpacing": "{letterSpacing.tighter}"
+      },
+      "type": "typography",
+      "description": "72px / 700"
+    },
+    "display-md": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.6xl}",
+        "fontWeight":    "{fontWeight.bold}",
+        "lineHeight":    "{lineHeight.tight}",
+        "letterSpacing": "{letterSpacing.tighter}"
+      },
+      "type": "typography",
+      "description": "60px / 700"
+    },
+    "display-sm": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.5xl}",
+        "fontWeight":    "{fontWeight.bold}",
+        "lineHeight":    "{lineHeight.tight}",
+        "letterSpacing": "{letterSpacing.tight}"
+      },
+      "type": "typography",
+      "description": "48px / 700"
+    },
+    "h1": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.4xl}",
+        "fontWeight":    "{fontWeight.bold}",
+        "lineHeight":    "{lineHeight.tight}",
+        "letterSpacing": "{letterSpacing.tight}"
+      },
+      "type": "typography",
+      "description": "36px / 700"
+    },
+    "h2": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.3xl}",
+        "fontWeight":    "{fontWeight.semibold}",
+        "lineHeight":    "{lineHeight.tight}",
+        "letterSpacing": "{letterSpacing.tight}"
+      },
+      "type": "typography",
+      "description": "30px / 600"
+    },
+    "h3": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.2xl}",
+        "fontWeight":    "{fontWeight.semibold}",
+        "lineHeight":    "{lineHeight.snug}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "24px / 600"
+    },
+    "h4": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.xl}",
+        "fontWeight":    "{fontWeight.semibold}",
+        "lineHeight":    "{lineHeight.snug}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "20px / 600"
+    },
+    "body-lg": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.lg}",
+        "fontWeight":    "{fontWeight.regular}",
+        "lineHeight":    "{lineHeight.relaxed}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "18px — large body"
+    },
+    "body": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.base}",
+        "fontWeight":    "{fontWeight.regular}",
+        "lineHeight":    "{lineHeight.normal}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "16px — default body"
+    },
+    "body-sm": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.sm}",
+        "fontWeight":    "{fontWeight.regular}",
+        "lineHeight":    "{lineHeight.normal}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "14px — small body, UI"
+    },
+    "label": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.sm}",
+        "fontWeight":    "{fontWeight.medium}",
+        "lineHeight":    "{lineHeight.normal}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "14px / 500 — form labels"
+    },
+    "caption": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.xs}",
+        "fontWeight":    "{fontWeight.regular}",
+        "lineHeight":    "{lineHeight.normal}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "12px — captions, helper text"
+    },
+    "overline": {
+      "value": {
+        "fontFamily":    "{fontFamily.sans}",
+        "fontSize":      "{fontSize.xs}",
+        "fontWeight":    "{fontWeight.semibold}",
+        "lineHeight":    "{lineHeight.normal}",
+        "letterSpacing": "{letterSpacing.widest}"
+      },
+      "type": "typography",
+      "description": "12px uppercase — section labels"
+    },
+    "code": {
+      "value": {
+        "fontFamily":    "{fontFamily.mono}",
+        "fontSize":      "{fontSize.sm}",
+        "fontWeight":    "{fontWeight.regular}",
+        "lineHeight":    "{lineHeight.relaxed}",
+        "letterSpacing": "{letterSpacing.normal}"
+      },
+      "type": "typography",
+      "description": "Inline code, snippets"
+    }
+  }
+}

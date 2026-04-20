@@ -1,0 +1,43 @@
+{
+  "fontFamily": {
+    "sans": { "value": "'Inter', system-ui, -apple-system, sans-serif", "type": "fontFamilies", "description": "Primary — UI, body, headings" },
+    "mono": { "value": "'JetBrains Mono', 'Fira Code', monospace", "type": "fontFamilies", "description": "Code, technical content" }
+  },
+  "fontSize": {
+    "xs":   { "value": "12", "type": "fontSizes", "description": "12px — labels, captions" },
+    "sm":   { "value": "14", "type": "fontSizes", "description": "14px — small body" },
+    "base": { "value": "16", "type": "fontSizes", "description": "16px — body default" },
+    "lg":   { "value": "18", "type": "fontSizes", "description": "18px — large body" },
+    "xl":   { "value": "20", "type": "fontSizes", "description": "20px — h4" },
+    "2xl":  { "value": "24", "type": "fontSizes", "description": "24px — h3" },
+    "3xl":  { "value": "30", "type": "fontSizes", "description": "30px — h2" },
+    "4xl":  { "value": "36", "type": "fontSizes", "description": "36px — h1" },
+    "5xl":  { "value": "48", "type": "fontSizes", "description": "48px — display sm" },
+    "6xl":  { "value": "60", "type": "fontSizes", "description": "60px — display md" },
+    "7xl":  { "value": "72", "type": "fontSizes", "description": "72px — display lg" },
+    "8xl":  { "value": "96", "type": "fontSizes", "description": "96px — display xl" }
+  },
+  "fontWeight": {
+    "regular":   { "value": "400", "type": "fontWeights" },
+    "medium":    { "value": "500", "type": "fontWeights" },
+    "semibold":  { "value": "600", "type": "fontWeights" },
+    "bold":      { "value": "700", "type": "fontWeights" },
+    "extrabold": { "value": "800", "type": "fontWeights" }
+  },
+  "lineHeight": {
+    "none":    { "value": "1",    "type": "lineHeights" },
+    "tight":   { "value": "1.2", "type": "lineHeights", "description": "Headings" },
+    "snug":    { "value": "1.375", "type": "lineHeights" },
+    "normal":  { "value": "1.5", "type": "lineHeights", "description": "Body default" },
+    "relaxed": { "value": "1.625", "type": "lineHeights", "description": "Long-form reading" },
+    "loose":   { "value": "2",    "type": "lineHeights" }
+  },
+  "letterSpacing": {
+    "tighter": { "value": "-0.05em", "type": "letterSpacing", "description": "Large display titles" },
+    "tight":   { "value": "-0.025em", "type": "letterSpacing", "description": "Headings" },
+    "normal":  { "value": "0em",     "type": "letterSpacing" },
+    "wide":    { "value": "0.025em", "type": "letterSpacing" },
+    "wider":   { "value": "0.05em",  "type": "letterSpacing", "description": "Labels, overlines" },
+    "widest":  { "value": "0.1em",   "type": "letterSpacing" }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "color": {
+    "background": {
+      "page":      { "value": "{color.neutral.0}",   "type": "color", "description": "Page / canvas background" },
+      "subtle":    { "value": "{color.neutral.50}",  "type": "color", "description": "Subtle section background" },
+      "muted":     { "value": "{color.neutral.100}", "type": "color", "description": "Muted / disabled background" },
+      "overlay":   { "value": "rgba(3, 7, 18, 0.5)", "type": "color", "description": "Modal overlay" }
+    },
+    "surface": {
+      "default":   { "value": "{color.neutral.0}",   "type": "color", "description": "Card, panel, dialog" },
+      "raised":    { "value": "{color.neutral.0}",   "type": "color", "description": "Elevated surface" },
+      "sunken":    { "value": "{color.neutral.50}",  "type": "color", "description": "Input background" },
+      "overlay":   { "value": "{color.neutral.0}",   "type": "color", "description": "Tooltip, popover" }
+    },
+    "text": {
+      "primary":    { "value": "{color.neutral.900}", "type": "color", "description": "Primary body text" },
+      "secondary":  { "value": "{color.neutral.600}", "type": "color", "description": "Supporting text" },
+      "tertiary":   { "value": "{color.neutral.400}", "type": "color", "description": "Hints, placeholders" },
+      "disabled":   { "value": "{color.neutral.300}", "type": "color" },
+      "inverse":    { "value": "{color.neutral.0}",   "type": "color", "description": "Text on dark bg" },
+      "brand":      { "value": "{color.brand.600}",   "type": "color", "description": "Brand-colored text" },
+      "link":       { "value": "{color.brand.500}",   "type": "color" },
+      "link-hover": { "value": "{color.brand.700}",   "type": "color" }
+    },
+    "border": {
+      "default":  { "value": "{color.neutral.200}", "type": "color", "description": "Default border" },
+      "subtle":   { "value": "{color.neutral.100}", "type": "color", "description": "Subtle divider" },
+      "strong":   { "value": "{color.neutral.400}", "type": "color" },
+      "brand":    { "value": "{color.brand.500}",   "type": "color" },
+      "focus":    { "value": "{color.brand.500}",   "type": "color", "description": "Focus ring" }
+    },
+    "action": {
+      "primary":          { "value": "{color.brand.500}",   "type": "color", "description": "Primary button bg" },
+      "primary-hover":    { "value": "{color.brand.600}",   "type": "color" },
+      "primary-active":   { "value": "{color.brand.700}",   "type": "color" },
+      "primary-text":     { "value": "{color.neutral.0}",   "type": "color" },
+      "secondary":        { "value": "{color.neutral.100}", "type": "color", "description": "Secondary button bg" },
+      "secondary-hover":  { "value": "{color.neutral.200}", "type": "color" },
+      "secondary-text":   { "value": "{color.neutral.900}", "type": "color" },
+      "ghost-hover":      { "value": "{color.neutral.50}",  "type": "color" },
+      "destructive":      { "value": "{color.error.500}",   "type": "color" },
+      "destructive-hover": { "value": "{color.error.700}",  "type": "color" }
+    },
+    "feedback": {
+      "success-bg":   { "value": "{color.success.50}",  "type": "color" },
+      "success-text": { "value": "{color.success.700}", "type": "color" },
+      "success-icon": { "value": "{color.success.500}", "type": "color" },
+      "warning-bg":   { "value": "{color.warning.50}",  "type": "color" },
+      "warning-text": { "value": "{color.warning.700}", "type": "color" },
+      "warning-icon": { "value": "{color.warning.500}", "type": "color" },
+      "error-bg":     { "value": "{color.error.50}",    "type": "color" },
+      "error-text":   { "value": "{color.error.700}",   "type": "color" },
+      "error-icon":   { "value": "{color.error.500}",   "type": "color" },
+      "info-bg":      { "value": "{color.info.50}",     "type": "color" },
+      "info-text":    { "value": "{color.info.700}",    "type": "color" },
+      "info-icon":    { "value": "{color.info.500}",    "type": "color" }
+    }
+  }
+}
